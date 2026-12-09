@@ -118,7 +118,7 @@
         },
         {
           "authors": ["Renkai Jiang", "Shuwei Song", "Xiapu Luo", "Ting Chen", "Ruijie Luo", "Bingsen Wang", "Ao Qiao"],
-          "title": "DEALS: Tracking Token Transfer Information Inconsistency",
+          "title": "DEALS——Track Token Transfer Information Inconsistency",
           "venue": "Journal of Computer Research and Development",
           "year": 2024,
           "ccf": "A"
