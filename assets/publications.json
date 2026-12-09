@@ -4,6 +4,13 @@
       "title": "Conference Papers",
       "items": [
         {
+          "authors": ["Yifan Cheng", "Jiashuo Zhang", "Yanlin Wang", "Yuanlong Cao", "Tao Liu", "Shuwei Song", "Jiachi Chen", "Ting Chen"],
+          "title": "Characterizing Real-World Defects in Multi-Agent Systems via LLM-Driven Issue Analysis",
+          "venue": "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+          "year": 2027,
+          "ccf": "B"
+        },
+        {
           "authors": ["Liang Wang", "Shuwei Song", "Ting Chen"],
           "equalContributionAuthors": ["Liang Wang", "Shuwei Song"],
           "title": "An Empirical Study of the Stablecoin-Oriented Blockchain: Smart Contracts, Transactions, and Security on Plasma",
